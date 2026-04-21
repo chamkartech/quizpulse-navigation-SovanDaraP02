@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+        The id MUST match the nav graph destination id exactly.
+        NavigationUI.onNavDestinationSelected() matches by id.
+    -->
+    <item
+        android:id="@+id/aboutFragment"
+        android:title="@string/about" />
+</menu>

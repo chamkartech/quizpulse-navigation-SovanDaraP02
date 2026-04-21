@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="ic_launcher_background">#6200EE</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Android Trivia</string>
+    <string name="better_luck">Better luck next time!</string>
+    <string name="game_over">Game Over!</string>
+    <string name="play_again">Play Again</string>
+    <string name="share">Share</string>
+    <string name="share_success_text">I scored %1$d out of %2$d in #AndroidTrivia! 🏆</string>
+    <string name="start_game">Start Game</string>
+    <string name="submit">Submit</string>
+    <string name="title_android_trivia">Android Trivia</string>
+    <string name="title_screen_subtitle">Test your Android knowledge!</string>
+    <string name="try_again">Try Again</string>
+    <string name="you_win">🏆 You Won!</string>
+    <style name="Theme.AndroidTrivia" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorPrimaryVariant">#3700B3</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#03DAC5</item>
+        <item name="colorSecondaryVariant">#018786</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:statusBarColor">#3700B3</item>
+    </style>
+</resources>

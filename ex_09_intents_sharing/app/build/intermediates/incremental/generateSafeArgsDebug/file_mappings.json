@@ -1,0 +1,1 @@
+[{"navFile":"src/main/res/navigation/nav_graph.xml","javaFiles":["com.example.androidtrivia.TitleFragmentDirections","com.example.androidtrivia.GameFragmentDirections","com.example.androidtrivia.GameWonFragmentDirections","com.example.androidtrivia.GameWonFragmentArgs","com.example.androidtrivia.GameOverFragmentDirections"]}]

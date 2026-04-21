@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/titleFragment">
+
+    <!-- ══════════════════════════════════════════════
+         TITLE FRAGMENT
+         ══════════════════════════════════════════════ -->
+    <fragment
+        android:id="@+id/titleFragment"
+        android:name="com.example.navbackstack.fragments.TitleFragment"
+        android:label="TitleFragment"
+        tools:layout="@layout/fragment_title">
+
+        <!-- Standard push: Title → Game -->
+        <action
+            android:id="@+id/action_title_to_game"
+            app:destination="@id/gameFragment" />
+    </fragment>
+
+    <!-- ══════════════════════════════════════════════
+         GAME FRAGMENT
+         ══════════════════════════════════════════════ -->
+    <fragment
+        android:id="@+id/gameFragment"
+        android:name="com.example.navbackstack.fragments.GameFragment"
+        android:label="GameFragment"
+        tools:layout="@layout/fragment_game">
+
+        <!--
+            ✅ CORRECT: Game → GameOver
+            popUpTo="gameFragment" inclusive="true"
+            → Pops GameFragment BEFORE pushing GameOverFragment
+            → Back stack: [Title, GameOver]  — no dead game!
+        -->
+        <action
+            android:id="@+id/action_game_to_gameOver"
+            app:destination="@id/gameOverFragment"
+            app:popUpTo="@id/gameFragment"
+            app:popUpToInclusive="true" />
+
+        <!--
+            ✅ CORRECT: Game → GameWon
+            Same popUpTo pattern
+        -->
+        <action
+            android:id="@+id/action_game_to_gameWon"
+            app:destination="@id/gameWonFragment"
+            app:popUpTo="@id/gameFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- ══════════════════════════════════════════════
+         GAME OVER FRAGMENT
+         ══════════════════════════════════════════════ -->
+    <fragment
+        android:id="@+id/gameOverFragment"
+        android:name="com.example.navbackstack.fragments.GameOverFragment"
+        android:label="GameOverFragment"
+        tools:layout="@layout/fragment_game_over">
+
+        <!--
+            ✅ CORRECT: GameOver → Game (Try Again)
+            popUpTo="titleFragment" inclusive="false"
+            → Keeps Title at bottom, removes everything above it
+            → Pushes fresh GameFragment
+        -->
+        <action
+            android:id="@+id/action_gameOver_to_game"
+            app:destination="@id/gameFragment"
+            app:popUpTo="@id/titleFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <!-- ══════════════════════════════════════════════
+         GAME WON FRAGMENT
+         ══════════════════════════════════════════════ -->
+    <fragment
+        android:id="@+id/gameWonFragment"
+        android:name="com.example.navbackstack.fragments.GameWonFragment"
+        android:label="GameWonFragment"
+        tools:layout="@layout/fragment_game_won">
+
+        <!--
+            ✅ CORRECT: GameWon → Game (Play Again)
+            Same as GameOver → Game
+        -->
+        <action
+            android:id="@+id/action_gameWon_to_game"
+            app:destination="@id/gameFragment"
+            app:popUpTo="@id/titleFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+</navigation>

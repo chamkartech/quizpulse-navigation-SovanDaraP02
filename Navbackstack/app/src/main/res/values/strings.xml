@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NavBackstack</string>
+    <string name="title_fragment">TitleFragment</string>
+    <string name="game_fragment">GameFragment</string>
+    <string name="game_over_fragment">GameOverFragment</string>
+    <string name="game_won_fragment">GameWonFragment</string>
+</resources>

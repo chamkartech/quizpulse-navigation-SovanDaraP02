@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Force light theme so the exercise colors always look correct.
+         Students can remove this to support dark mode as an extension task. -->
+    <style name="Theme.NavBackstack" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/title_bar</item>
+        <item name="colorPrimaryVariant">@color/title_accent</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/game_bar</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/bg_primary</item>
+        <item name="android:statusBarColor">@color/title_accent</item>
+    </style>
+</resources>

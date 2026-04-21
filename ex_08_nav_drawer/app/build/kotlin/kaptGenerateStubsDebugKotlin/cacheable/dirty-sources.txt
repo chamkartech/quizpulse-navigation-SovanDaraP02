@@ -1,0 +1,7 @@
+/Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/java/com/example/android/navigation/GameOverFragment.kt
+/Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/java/com/example/android/navigation/GameWonFragment.kt
+/Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/java/com/example/android/navigation/MainActivity.kt
+/Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/java/com/example/android/navigation/TitleFragment.kt
+/Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/java/com/example/android/navigation/AboutFragment.kt
+/Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/java/com/example/android/navigation/GameFragment.kt
+/Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/java/com/example/android/navigation/RulesFragment.kt

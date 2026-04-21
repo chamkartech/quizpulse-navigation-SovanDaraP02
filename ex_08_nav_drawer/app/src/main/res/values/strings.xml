@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Trivia</string>
+
+    <!-- Emoji via safe XML unicode escapes -->
+    <string name="icon_trophy">&#x1F3C6;</string>
+    <string name="icon_sad">&#x1F614;</string>
+    <string name="icon_scroll">&#x1F4DC;</string>
+    <string name="icon_info">&#x2139;</string>
+    <string name="icon_star">&#x2B50;</string>
+
+    <!-- Title Fragment -->
+    <string name="title_subtitle">Test your Android knowledge!</string>
+    <string name="play_button_text">Play!</string>
+    <string name="android_trivia_logo">Android Trivia Logo</string>
+
+    <!-- Game Fragment -->
+    <string name="submit_button_text">Submit</string>
+    <string name="question_count">Question %1$d of %2$d</string>
+
+    <!-- Game Won Fragment -->
+    <string name="you_won">You Won!</string>
+    <string name="congratulations">Congratulations! You answered all questions correctly.\nKeep up the great work!</string>
+
+    <!-- Game Over Fragment -->
+    <string name="game_over">Game Over</string>
+    <string name="game_over_message">Oops! That was incorrect.\nStudy up and try again!</string>
+    <string name="try_again_button_text">Play Again</string>
+
+    <!-- Rules Fragment -->
+    <string name="rules">Rules</string>
+    <string name="rules_title">Rules</string>
+    <string name="rules_text">Welcome to Android Trivia!\n\n- Each question has four possible answers.\n- Select the correct answer and tap Submit.\n- Answer correctly to advance to the next question.\n- One wrong answer and the game is over!\n- Answer all questions correctly to win.\n\nGood luck!</string>
+
+    <!-- About Fragment -->
+    <string name="about">About</string>
+    <string name="about_title">About</string>
+    <string name="about_text">Android Trivia is a sample app from the Udacity Android with Kotlin course.\n\nIt demonstrates Jetpack Navigation Component, Navigation Drawer, and Fragment-based architecture.</string>
+    <string name="about_navigation_component">Built with:\n- Jetpack Navigation Component\n- DrawerLayout + NavigationView\n- NavigationUI helpers\n- Data Binding\n- Kotlin</string>
+
+    <!-- Nav Header -->
+    <string name="nav_header_title">Android Trivia</string>
+    <string name="nav_header_subtitle">Powered by Navigation Component</string>
+    <string name="nav_header_icon_description">App icon in navigation header</string>
+</resources>

@@ -1,0 +1,363 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:2:1-23:12
+INJECTED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:2:1-23:12
+INJECTED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:2:1-23:12
+INJECTED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:2:1-23:12
+MERGED from [androidx.databinding:databinding-adapters:8.3.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/eb08ac5aa7258f1b2435f37fd39bb476/transformed/databinding-adapters-8.3.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.databinding:databinding-ktx:8.3.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/0b3d871e44181f0f3200774920ef091a/transformed/jetified-databinding-ktx-8.3.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.databinding:databinding-runtime:8.3.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/415d69240a7584204fe9b96194ef8e58/transformed/databinding-runtime-8.3.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/4d9355d3ed8d6357aa4ba6aaf196825b/transformed/navigation-common-2.7.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/01e8a1ecb3ab55549411bf88a6577172/transformed/navigation-common-ktx-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/eba4902c8d64a074c4278d07d8f74a9e/transformed/navigation-runtime-2.7.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/d30b81418e18bca14b8fb21f8868f2be/transformed/navigation-runtime-ktx-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-fragment:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/a58819ca280b4fda4f83f6e68686c5a4/transformed/navigation-fragment-2.7.6/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/dcd29b4c299343ebe0a07a0cd0529278/transformed/navigation-fragment-ktx-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/98a22543cecfc8468d3a9f3f04d4645f/transformed/navigation-ui-ktx-2.7.6/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/fd09d53333384c44f323772432db0364/transformed/navigation-ui-2.7.6/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.material:material:1.11.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/a02d67729bc8e744b83c9d801a730f92/transformed/material-1.11.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/macbookpro/.gradle/caches/9.4.1/transforms/7c4dfe9522efd78682f03b19fd5cc28a/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/a8605af4f83d189aa472a0879961128d/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/5f1417840a4dd03056cf43204ed08008/transformed/appcompat-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/8a382b6e03cda2c966e1898cbfa19af0/transformed/drawerlayout-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/9f4617151856f23a103635c8e520dd02/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/89425351be946614fd9ac506d2e8d5f3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/0be9aeceacf9c4dc0d5f33bc67de44b9/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/2801edbdd674113d70784f1faf607eee/transformed/jetified-fragment-ktx-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/64a2bda523da375664639e61d2eeb6e2/transformed/fragment-1.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/ebc21db0d10f6e60ed21918a1dc3ca7e/transformed/jetified-activity-ktx-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/2fd19fe45f42e37c59b6a15d395782f7/transformed/jetified-activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/98c33b18bf68147f3f17cc6fcef7331b/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/03e06eaa2eb51d06ba62b09f8d312878/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/b87eae0fd8e6607c3119622599cb910c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/010e84540948b7cd42a5760045768634/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/179c3d2926b3e187d8c950f70cb8fb02/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/2f8576bed6e1970359b1291aac2780bf/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/4df37db45a3867c3af7e18248d80d8fa/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/052455fcea7c3c509588055c2e7c7f3a/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/fc62be8a4e3353f202f695f735482a53/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/6a0c6adf6db6637f78cc63e1ce10cf7f/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.4.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/1750f9fa4d204fc0a92d136f74504eb3/transformed/transition-1.4.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/76848bf76c039aad400fed8c6ef02d1f/transformed/jetified-window-1.0.0/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3179c812247c9307e4608472431e4c53/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/b01b9ea6b03094f5ea403691c8f5a9c9/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3abcc408bc690af1bdcf5106f4a5cd72/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/25666993696324d1379f98b0470dda86/transformed/jetified-lifecycle-service-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/bd5397f41e7798962b0c4cccb2960a4b/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/6842f26e4dd7f3d2c8e20822e645e2aa/transformed/jetified-lifecycle-livedata-core-ktx-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3a907aa79534a359e124e1d2344bc564/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/928811ab359863ac8497592b27dd7b78/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/2f7dadf6271683236243398dadbb8450/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/07dc82561a7e253fa1345b097154ee41/transformed/jetified-lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/e118ed917866aa61f40009a60ffc5830/transformed/jetified-lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3a8ec728452a2fe7e63f49026c818af4/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/d0edfcea2326d666e6e5e3d32f9c43dc/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/d677f141efcb563194b0b5017ef165a6/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.databinding:viewbinding:8.3.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/7b35b4a5160d5e360ace8c1add9df96e/transformed/jetified-viewbinding-8.3.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/e5cddcb9884219fde24afbb4c892bf1a/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3174d88bb74d9413794da7aa74b250fd/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/5263730450bdc903020c6726cb29eb93/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/12feea82e2f59ebb2d9d19b18471989b/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/f5e424f04c5529365dce06db64583210/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/c9a0cd07b0d4d51425cda5f1e35dc20b/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/1cf46e80635ad585e779be751fc92f40/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/c55633124d66fc23d8275faee707ac01/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/e00b2d1ff05786b97e4bc0e3c01162ab/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/84378912853bc5650e13c06320f48fdf/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:4:5-21:19
+INJECTED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:4:5-21:19
+MERGED from [com.google.android.material:material:1.11.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/a02d67729bc8e744b83c9d801a730f92/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.11.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/a02d67729bc8e744b83c9d801a730f92/transformed/material-1.11.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/macbookpro/.gradle/caches/9.4.1/transforms/7c4dfe9522efd78682f03b19fd5cc28a/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/macbookpro/.gradle/caches/9.4.1/transforms/7c4dfe9522efd78682f03b19fd5cc28a/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/89425351be946614fd9ac506d2e8d5f3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/89425351be946614fd9ac506d2e8d5f3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.window:window:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/76848bf76c039aad400fed8c6ef02d1f/transformed/jetified-window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.window:window:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/76848bf76c039aad400fed8c6ef02d1f/transformed/jetified-window-1.0.0/AndroidManifest.xml:24:5-31:19
+MERGED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/bd5397f41e7798962b0c4cccb2960a4b/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/bd5397f41e7798962b0c4cccb2960a4b/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/5263730450bdc903020c6726cb29eb93/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/5263730450bdc903020c6726cb29eb93/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/f5e424f04c5529365dce06db64583210/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/f5e424f04c5529365dce06db64583210/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:9:9-35
+	android:label
+		ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:7:9-41
+	android:roundIcon
+		ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:8:9-54
+	android:icon
+		ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:6:9-43
+	android:allowBackup
+		ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:5:9-35
+	android:theme
+		ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:10:9-51
+activity#com.example.android.navigation.MainActivity
+ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:12:9-19:20
+	android:exported
+		ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:14:13-36
+	android:name
+		ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:13:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:15:13-18:29
+action#android.intent.action.MAIN
+ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:16:17-69
+	android:name
+		ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:16:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:17:17-77
+	android:name
+		ADDED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml:17:27-74
+uses-sdk
+INJECTED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml
+INJECTED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:databinding-adapters:8.3.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/eb08ac5aa7258f1b2435f37fd39bb476/transformed/databinding-adapters-8.3.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-adapters:8.3.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/eb08ac5aa7258f1b2435f37fd39bb476/transformed/databinding-adapters-8.3.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-ktx:8.3.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/0b3d871e44181f0f3200774920ef091a/transformed/jetified-databinding-ktx-8.3.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-ktx:8.3.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/0b3d871e44181f0f3200774920ef091a/transformed/jetified-databinding-ktx-8.3.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-runtime:8.3.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/415d69240a7584204fe9b96194ef8e58/transformed/databinding-runtime-8.3.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:databinding-runtime:8.3.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/415d69240a7584204fe9b96194ef8e58/transformed/databinding-runtime-8.3.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/4d9355d3ed8d6357aa4ba6aaf196825b/transformed/navigation-common-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/4d9355d3ed8d6357aa4ba6aaf196825b/transformed/navigation-common-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/01e8a1ecb3ab55549411bf88a6577172/transformed/navigation-common-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/01e8a1ecb3ab55549411bf88a6577172/transformed/navigation-common-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/eba4902c8d64a074c4278d07d8f74a9e/transformed/navigation-runtime-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/eba4902c8d64a074c4278d07d8f74a9e/transformed/navigation-runtime-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/d30b81418e18bca14b8fb21f8868f2be/transformed/navigation-runtime-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/d30b81418e18bca14b8fb21f8868f2be/transformed/navigation-runtime-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/a58819ca280b4fda4f83f6e68686c5a4/transformed/navigation-fragment-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/a58819ca280b4fda4f83f6e68686c5a4/transformed/navigation-fragment-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/dcd29b4c299343ebe0a07a0cd0529278/transformed/navigation-fragment-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-fragment-ktx:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/dcd29b4c299343ebe0a07a0cd0529278/transformed/navigation-fragment-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/98a22543cecfc8468d3a9f3f04d4645f/transformed/navigation-ui-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/98a22543cecfc8468d3a9f3f04d4645f/transformed/navigation-ui-ktx-2.7.6/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/fd09d53333384c44f323772432db0364/transformed/navigation-ui-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.6] /Users/macbookpro/.gradle/caches/9.4.1/transforms/fd09d53333384c44f323772432db0364/transformed/navigation-ui-2.7.6/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/a02d67729bc8e744b83c9d801a730f92/transformed/material-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.11.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/a02d67729bc8e744b83c9d801a730f92/transformed/material-1.11.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/macbookpro/.gradle/caches/9.4.1/transforms/7c4dfe9522efd78682f03b19fd5cc28a/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/macbookpro/.gradle/caches/9.4.1/transforms/7c4dfe9522efd78682f03b19fd5cc28a/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/a8605af4f83d189aa472a0879961128d/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/a8605af4f83d189aa472a0879961128d/transformed/jetified-appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/5f1417840a4dd03056cf43204ed08008/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.6.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/5f1417840a4dd03056cf43204ed08008/transformed/appcompat-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/8a382b6e03cda2c966e1898cbfa19af0/transformed/drawerlayout-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/8a382b6e03cda2c966e1898cbfa19af0/transformed/drawerlayout-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/9f4617151856f23a103635c8e520dd02/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/9f4617151856f23a103635c8e520dd02/transformed/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/89425351be946614fd9ac506d2e8d5f3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/89425351be946614fd9ac506d2e8d5f3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/0be9aeceacf9c4dc0d5f33bc67de44b9/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/0be9aeceacf9c4dc0d5f33bc67de44b9/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/2801edbdd674113d70784f1faf607eee/transformed/jetified-fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/2801edbdd674113d70784f1faf607eee/transformed/jetified-fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/64a2bda523da375664639e61d2eeb6e2/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/64a2bda523da375664639e61d2eeb6e2/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/ebc21db0d10f6e60ed21918a1dc3ca7e/transformed/jetified-activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/ebc21db0d10f6e60ed21918a1dc3ca7e/transformed/jetified-activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/2fd19fe45f42e37c59b6a15d395782f7/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/2fd19fe45f42e37c59b6a15d395782f7/transformed/jetified-activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/98c33b18bf68147f3f17cc6fcef7331b/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/98c33b18bf68147f3f17cc6fcef7331b/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/03e06eaa2eb51d06ba62b09f8d312878/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/03e06eaa2eb51d06ba62b09f8d312878/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/b87eae0fd8e6607c3119622599cb910c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/b87eae0fd8e6607c3119622599cb910c/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/010e84540948b7cd42a5760045768634/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/010e84540948b7cd42a5760045768634/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/179c3d2926b3e187d8c950f70cb8fb02/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/179c3d2926b3e187d8c950f70cb8fb02/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/2f8576bed6e1970359b1291aac2780bf/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/2f8576bed6e1970359b1291aac2780bf/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/4df37db45a3867c3af7e18248d80d8fa/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/4df37db45a3867c3af7e18248d80d8fa/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/052455fcea7c3c509588055c2e7c7f3a/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/052455fcea7c3c509588055c2e7c7f3a/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/fc62be8a4e3353f202f695f735482a53/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/fc62be8a4e3353f202f695f735482a53/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/6a0c6adf6db6637f78cc63e1ce10cf7f/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/6a0c6adf6db6637f78cc63e1ce10cf7f/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.4.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/1750f9fa4d204fc0a92d136f74504eb3/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/1750f9fa4d204fc0a92d136f74504eb3/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/76848bf76c039aad400fed8c6ef02d1f/transformed/jetified-window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/76848bf76c039aad400fed8c6ef02d1f/transformed/jetified-window-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3179c812247c9307e4608472431e4c53/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3179c812247c9307e4608472431e4c53/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/b01b9ea6b03094f5ea403691c8f5a9c9/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/b01b9ea6b03094f5ea403691c8f5a9c9/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3abcc408bc690af1bdcf5106f4a5cd72/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3abcc408bc690af1bdcf5106f4a5cd72/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/25666993696324d1379f98b0470dda86/transformed/jetified-lifecycle-service-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/25666993696324d1379f98b0470dda86/transformed/jetified-lifecycle-service-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/bd5397f41e7798962b0c4cccb2960a4b/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/bd5397f41e7798962b0c4cccb2960a4b/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/6842f26e4dd7f3d2c8e20822e645e2aa/transformed/jetified-lifecycle-livedata-core-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/6842f26e4dd7f3d2c8e20822e645e2aa/transformed/jetified-lifecycle-livedata-core-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3a907aa79534a359e124e1d2344bc564/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3a907aa79534a359e124e1d2344bc564/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/928811ab359863ac8497592b27dd7b78/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/928811ab359863ac8497592b27dd7b78/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/2f7dadf6271683236243398dadbb8450/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/2f7dadf6271683236243398dadbb8450/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/07dc82561a7e253fa1345b097154ee41/transformed/jetified-lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/07dc82561a7e253fa1345b097154ee41/transformed/jetified-lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/e118ed917866aa61f40009a60ffc5830/transformed/jetified-lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/e118ed917866aa61f40009a60ffc5830/transformed/jetified-lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3a8ec728452a2fe7e63f49026c818af4/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3a8ec728452a2fe7e63f49026c818af4/transformed/jetified-lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/d0edfcea2326d666e6e5e3d32f9c43dc/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/d0edfcea2326d666e6e5e3d32f9c43dc/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/d677f141efcb563194b0b5017ef165a6/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/d677f141efcb563194b0b5017ef165a6/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.databinding:viewbinding:8.3.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/7b35b4a5160d5e360ace8c1add9df96e/transformed/jetified-viewbinding-8.3.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.3.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/7b35b4a5160d5e360ace8c1add9df96e/transformed/jetified-viewbinding-8.3.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/e5cddcb9884219fde24afbb4c892bf1a/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/e5cddcb9884219fde24afbb4c892bf1a/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3174d88bb74d9413794da7aa74b250fd/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/3174d88bb74d9413794da7aa74b250fd/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/5263730450bdc903020c6726cb29eb93/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/5263730450bdc903020c6726cb29eb93/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/12feea82e2f59ebb2d9d19b18471989b/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/12feea82e2f59ebb2d9d19b18471989b/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/f5e424f04c5529365dce06db64583210/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/f5e424f04c5529365dce06db64583210/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/c9a0cd07b0d4d51425cda5f1e35dc20b/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/c9a0cd07b0d4d51425cda5f1e35dc20b/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/1cf46e80635ad585e779be751fc92f40/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/1cf46e80635ad585e779be751fc92f40/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/c55633124d66fc23d8275faee707ac01/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/c55633124d66fc23d8275faee707ac01/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/e00b2d1ff05786b97e4bc0e3c01162ab/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/e00b2d1ff05786b97e4bc0e3c01162ab/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/84378912853bc5650e13c06320f48fdf/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/84378912853bc5650e13c06320f48fdf/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/macbookpro/Downloads/Step-Android_exercises/AndroidTrivia-8/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/89425351be946614fd9ac506d2e8d5f3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/bd5397f41e7798962b0c4cccb2960a4b/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/bd5397f41e7798962b0c4cccb2960a4b/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/5263730450bdc903020c6726cb29eb93/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/macbookpro/.gradle/caches/9.4.1/transforms/5263730450bdc903020c6726cb29eb93/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/89425351be946614fd9ac506d2e8d5f3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/89425351be946614fd9ac506d2e8d5f3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/89425351be946614fd9ac506d2e8d5f3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/89425351be946614fd9ac506d2e8d5f3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/89425351be946614fd9ac506d2e8d5f3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/89425351be946614fd9ac506d2e8d5f3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/89425351be946614fd9ac506d2e8d5f3/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/76848bf76c039aad400fed8c6ef02d1f/transformed/jetified-window-1.0.0/AndroidManifest.xml:25:9-27:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/76848bf76c039aad400fed8c6ef02d1f/transformed/jetified-window-1.0.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/76848bf76c039aad400fed8c6ef02d1f/transformed/jetified-window-1.0.0/AndroidManifest.xml:26:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/76848bf76c039aad400fed8c6ef02d1f/transformed/jetified-window-1.0.0/AndroidManifest.xml:28:9-30:40
+	android:required
+		ADDED from [androidx.window:window:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/76848bf76c039aad400fed8c6ef02d1f/transformed/jetified-window-1.0.0/AndroidManifest.xml:30:13-37
+	android:name
+		ADDED from [androidx.window:window:1.0.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/76848bf76c039aad400fed8c6ef02d1f/transformed/jetified-window-1.0.0/AndroidManifest.xml:29:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+permission#com.example.android.navigation.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+uses-permission#com.example.android.navigation.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/95897bea7d078012d2d7195da297bb51/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/bd5397f41e7798962b0c4cccb2960a4b/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/bd5397f41e7798962b0c4cccb2960a4b/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/macbookpro/.gradle/caches/9.4.1/transforms/bd5397f41e7798962b0c4cccb2960a4b/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /Users/macbookpro/.gradle/caches/9.4.1/transforms/616c1783e725f60bed0d2a01be73b4ac/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92

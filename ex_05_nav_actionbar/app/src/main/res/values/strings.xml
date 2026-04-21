@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Trivia</string>
+
+    <!-- Title Fragment -->
+    <string name="title_android_trivia">Android Trivia</string>
+    <string name="title_subtitle">Test your Android knowledge!</string>
+    <string name="title_button_play">Play</string>
+
+    <!-- Game Fragment -->
+    <string name="title_android_trivia_question">Android Trivia</string>
+    <string name="submit_button">Submit Answer</string>
+    <string name="question_of">Question %1$d / %2$d</string>
+    <string name="select_answer_toast">Please select an answer!</string>
+
+    <!-- Game Won Fragment -->
+    <string name="title_game_won">Game Won!</string>
+    <string name="won_emoji">&#x1F3C6;</string>
+    <string name="won_title">Congratulations!</string>
+    <string name="won_subtitle">You answered all questions correctly!</string>
+    <string name="play_again_button">Play Again</string>
+    <string name="leaderboard_button">Leaderboard</string>
+
+    <!-- Game Over Fragment -->
+    <string name="title_game_over">Game Over</string>
+    <string name="over_emoji">&#x1F622;</string>
+    <string name="over_title">Game Over!</string>
+    <string name="over_subtitle">Wrong answer. Better luck next time!</string>
+    <string name="try_again_button">Try Again</string>
+
+    <!-- Leaderboard Fragment -->
+    <string name="title_leaderboard">Leaderboard</string>
+    <string name="leaderboard_heading">Top Scores</string>
+    <string name="rank_1_label">#1</string>
+    <string name="rank_2_label">#2</string>
+    <string name="rank_3_label">#3</string>
+    <string name="rank_4_label">#4</string>
+    <string name="rank_5_label">#5</string>
+    <string name="rank_1_name">You</string>
+    <string name="rank_2_name">Alex</string>
+    <string name="rank_3_name">Sam</string>
+    <string name="rank_4_name">Jordan</string>
+    <string name="rank_5_name">Riley</string>
+    <string name="rank_1_score">3000 pts</string>
+    <string name="rank_2_score">2800 pts</string>
+    <string name="rank_3_score">2500 pts</string>
+    <string name="rank_4_score">2100 pts</string>
+    <string name="rank_5_score">1900 pts</string>
+
+    <!-- About Fragment -->
+    <string name="about_android_trivia">About Android Trivia</string>
+    <string name="about_text">Android Trivia is a trivia game about the Android OS.\n\nThis app was built for Exercise 05 - Navigation Component: ActionBar &amp; Up Button.</string>
+    <string name="features_heading">Navigation Features Demonstrated</string>
+    <string name="feature_1">ActionBar linked to NavController</string>
+    <string name="feature_2">Up button via NavigationUI (TODO 01-03)</string>
+    <string name="feature_3">Automatic title updates per fragment</string>
+    <string name="feature_4">Back stack management</string>
+    <string name="feature_5">Slide transition animations</string>
+
+    <!-- Menu -->
+    <string name="about">About</string>
+</resources>

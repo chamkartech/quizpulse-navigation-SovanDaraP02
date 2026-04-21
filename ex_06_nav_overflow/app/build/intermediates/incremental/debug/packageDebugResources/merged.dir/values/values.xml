@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#FF000000</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="purple_900">#FF1A0055</color>
+    <color name="surface_card">#FFF3F0FA</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="text_secondary">#FF666666</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="about">About</string>
+    <string name="about_label">About</string>
+    <string name="about_text">Android Trivia is a Navigation Component demo app.\n\nThis exercise demonstrates:\n• The deprecated setHasOptionsMenu() API\n• The modern MenuProvider API (Fragment 1.4.0+)\n• Navigation with NavController\n• ActionBar Up button behavior\n\nBuilt for Exercise 06 — Overflow Menu.</string>
+    <string name="about_title">About Android Trivia</string>
+    <string name="app_name">Android Trivia</string>
+    <string name="congratulations">Congratulations!</string>
+    <string name="game_fragment_label">Android Trivia</string>
+    <string name="game_over_label">Game Over</string>
+    <string name="game_over_text">Oops! That was incorrect. Try again!</string>
+    <string name="game_won_label">You Won!</string>
+    <string name="play_again">Play Again</string>
+    <string name="play_button">▶ Play Game</string>
+    <string name="question_label">Question</string>
+    <string name="submit_button">Submit Answer</string>
+    <string name="title_fragment_label">Android Trivia</string>
+    <string name="try_again">Try Again</string>
+    <string name="welcome_subtitle">Test your Android knowledge with fun trivia questions.</string>
+    <string name="welcome_title">Welcome to Android Trivia!</string>
+    <string name="you_won">You answered correctly! 🎉</string>
+    <style name="Theme.AndroidTrivia" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/purple_700</item>
+        <item name="colorPrimaryVariant">@color/purple_900</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:statusBarColor" ns1:targetApi="l">?attr/colorPrimaryVariant</item>
+    </style>
+</resources>

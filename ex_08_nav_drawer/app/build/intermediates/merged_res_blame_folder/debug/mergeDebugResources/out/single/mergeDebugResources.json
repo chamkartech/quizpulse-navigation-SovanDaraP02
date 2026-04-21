@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.example.android.navigation.app-debug-50:/menu_navdrawer_menu.xml.flat",
+        "source": "com.example.android.navigation.app-main-52:/menu/navdrawer_menu.xml"
+    },
+    {
+        "merged": "com.example.android.navigation.app-debug-50:/layout_nav_header.xml.flat",
+        "source": "com.example.android.navigation.app-main-52:/layout/nav_header.xml"
+    },
+    {
+        "merged": "com.example.android.navigation.app-debug-50:/navigation_navigation.xml.flat",
+        "source": "com.example.android.navigation.app-main-52:/navigation/navigation.xml"
+    },
+    {
+        "merged": "com.example.android.navigation.app-debug-50:/layout_fragment_rules.xml.flat",
+        "source": "com.example.android.navigation.app-main-52:/layout/fragment_rules.xml"
+    },
+    {
+        "merged": "com.example.android.navigation.app-debug-50:/layout_fragment_title.xml.flat",
+        "source": "com.example.android.navigation.app-main-52:/layout/fragment_title.xml"
+    },
+    {
+        "merged": "com.example.android.navigation.app-debug-50:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.android.navigation.app-main-52:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.android.navigation.app-debug-50:/layout_fragment_game_won.xml.flat",
+        "source": "com.example.android.navigation.app-main-52:/layout/fragment_game_won.xml"
+    },
+    {
+        "merged": "com.example.android.navigation.app-debug-50:/layout_activity_main.xml.flat",
+        "source": "com.example.android.navigation.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.android.navigation.app-debug-50:/layout_fragment_about.xml.flat",
+        "source": "com.example.android.navigation.app-main-52:/layout/fragment_about.xml"
+    },
+    {
+        "merged": "com.example.android.navigation.app-debug-50:/layout_fragment_game.xml.flat",
+        "source": "com.example.android.navigation.app-main-52:/layout/fragment_game.xml"
+    },
+    {
+        "merged": "com.example.android.navigation.app-debug-50:/layout_fragment_game_over.xml.flat",
+        "source": "com.example.android.navigation.app-main-52:/layout/fragment_game_over.xml"
+    },
+    {
+        "merged": "com.example.android.navigation.app-debug-50:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.android.navigation.app-main-52:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

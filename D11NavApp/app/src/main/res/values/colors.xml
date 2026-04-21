@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_primary">#6C63FF</color>
+    <color name="purple_dark">#534AB7</color>
+    <color name="purple_light">#EEEDFE</color>
+    <color name="purple_accent">#9580FF</color>
+    <color name="teal_accent">#1D9E75</color>
+    <color name="coral_accent">#D85A30</color>
+    <color name="amber_accent">#BA7517</color>
+    <color name="surface">#F8F7FF</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6E6E8A</color>
+    <color name="divider">#E8E8F0</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="status_bar">#1A1A2E</color>
+</resources>

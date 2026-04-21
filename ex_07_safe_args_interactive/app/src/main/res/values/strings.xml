@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">Android Trivia</string>
+    <string name="android_trivia">Android Trivia</string>
+
+    <!-- Title Fragment -->
+    <string name="title_android_trivia">Android Trivia</string>
+    <string name="subtitle">Test Your Android Knowledge!</string>
+    <string name="play_button">▶  Play</string>
+
+    <!-- Game Fragment -->
+    <string name="question_label">Question %1$d / %2$d</string>
+    <string name="submit_button">Submit</string>
+    <string name="correct_toast">Correct! 🎉</string>
+    <string name="wrong_toast">Wrong! The answer was: %1$s</string>
+
+    <!-- Game Won Fragment -->
+    <string name="you_win">🏆  You Won!</string>
+    <string name="congrats">Congratulations!</string>
+    <string name="total_questions">Total Questions</string>
+    <string name="correct_answers">Correct Answers</string>
+    <string name="play_again">▶  Play Again</string>
+
+    <!-- Game Over Fragment -->
+    <string name="game_over">😔  Game Over</string>
+    <string name="better_luck">Better luck next time!</string>
+    <string name="try_again">↺  Try Again</string>
+
+    <!-- Questions -->
+    <string name="q1">Which class exposes LiveData to the UI?</string>
+    <string name="q1_a">Fragment</string>
+    <string name="q1_b">ViewModel</string>
+    <string name="q1_c">Activity</string>
+    <string name="q1_d">Repository</string>
+
+    <string name="q2">What annotation marks a Composable function?</string>
+    <string name="q2_a">@Preview</string>
+    <string name="q2_b">@Composable</string>
+    <string name="q2_c">@Component</string>
+    <string name="q2_d">@Inject</string>
+
+    <string name="q3">Safe Args generates type-safe code at which phase?</string>
+    <string name="q3_a">Runtime</string>
+    <string name="q3_b">Debug only</string>
+    <string name="q3_c">Compile time</string>
+    <string name="q3_d">Test time</string>
+
+    <string name="q4">Which NavGraph argType represents a whole number?</string>
+    <string name="q4_a">Int</string>
+    <string name="q4_b">Number</string>
+    <string name="q4_c">integer</string>
+    <string name="q4_d">long</string>
+
+    <string name="q5">Which delegate retrieves Safe Args in a Fragment?</string>
+    <string name="q5_a">by lazy</string>
+    <string name="q5_b">by viewModels</string>
+    <string name="q5_c">by navArgs</string>
+    <string name="q5_d">by activityViewModels</string>
+</resources>

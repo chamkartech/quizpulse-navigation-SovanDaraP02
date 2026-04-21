@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/layout_fragment_game_won.xml.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/layout/fragment_game_won.xml"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/navigation_nav_graph.xml.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/layout_fragment_about.xml.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/layout/fragment_about.xml"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/anim_slide_in_left.xml.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/anim/slide_in_left.xml"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/anim_slide_out_left.xml.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/layout_fragment_title.xml.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/layout/fragment_title.xml"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/anim_slide_in_right.xml.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/layout_fragment_game_over.xml.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/layout/fragment_game_over.xml"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/layout_fragment_leaderboard.xml.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/layout/fragment_leaderboard.xml"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/layout_activity_main.xml.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/menu_overflow_menu.xml.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/menu/overflow_menu.xml"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/layout_fragment_game.xml.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/layout/fragment_game.xml"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/anim_slide_out_right.xml.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/anim/slide_out_right.xml"
+    },
+    {
+        "merged": "com.example.android.androidtrivia.app-debug-50:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.android.androidtrivia.app-main-52:/mipmap-mdpi/ic_launcher.png"
+    }
+]

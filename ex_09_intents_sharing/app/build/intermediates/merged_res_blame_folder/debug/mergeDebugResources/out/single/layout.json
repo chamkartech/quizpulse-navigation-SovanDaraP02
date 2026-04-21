@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "/Users/macbookpro/.gradle/daemon/8.7/com.example.androidtrivia.app-mergeDebugResources-46:/layout/fragment_game.xml",
+        "source": "/Users/macbookpro/.gradle/daemon/8.7/com.example.androidtrivia.app-main-49:/layout/fragment_game.xml"
+    },
+    {
+        "merged": "/Users/macbookpro/.gradle/daemon/8.7/com.example.androidtrivia.app-mergeDebugResources-46:/layout/activity_main.xml",
+        "source": "/Users/macbookpro/.gradle/daemon/8.7/com.example.androidtrivia.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/macbookpro/.gradle/daemon/8.7/com.example.androidtrivia.app-mergeDebugResources-46:/layout/fragment_game_won.xml",
+        "source": "/Users/macbookpro/.gradle/daemon/8.7/com.example.androidtrivia.app-main-49:/layout/fragment_game_won.xml"
+    },
+    {
+        "merged": "com.example.androidtrivia.app-mergeDebugResources-46:/layout/activity_main.xml",
+        "source": "com.example.androidtrivia.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/macbookpro/.gradle/daemon/8.7/com.example.androidtrivia.app-mergeDebugResources-46:/layout/fragment_game_over.xml",
+        "source": "/Users/macbookpro/.gradle/daemon/8.7/com.example.androidtrivia.app-main-49:/layout/fragment_game_over.xml"
+    },
+    {
+        "merged": "/Users/macbookpro/.gradle/daemon/8.7/com.example.androidtrivia.app-mergeDebugResources-46:/layout/fragment_title.xml",
+        "source": "/Users/macbookpro/.gradle/daemon/8.7/com.example.androidtrivia.app-main-49:/layout/fragment_title.xml"
+    }
+]

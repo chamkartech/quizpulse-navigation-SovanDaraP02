@@ -1,0 +1,35 @@
+package com.example.androidtrivia
+
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.fragment.app.Fragment
+import com.example.androidtrivia.databinding.FragmentAboutBinding
+
+/**
+ * AboutFragment — reached via the overflow menu (⋮) on the Title screen.
+ *
+ * The overflow menu is ONLY shown on TitleFragment because MenuProvider
+ * is tied to viewLifecycleOwner with Lifecycle.State.RESUMED.
+ * When you navigate away, the menu is automatically removed.
+ */
+class AboutFragment : Fragment() {
+
+    private var _binding: FragmentAboutBinding? = null
+    private val binding get() = _binding!!
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View {
+        _binding = FragmentAboutBinding.inflate(inflater, container, false)
+        return binding.root
+    }
+
+    override fun onDestroyView() {
+        super.onDestroyView()
+        _binding = null
+    }
+}
